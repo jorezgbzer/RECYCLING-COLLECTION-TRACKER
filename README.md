@@ -6,8 +6,6 @@ This project was developed as part of the **CP1 course** at **Lebanese American 
 
 ## Project Demo
 
-## Project Demo
-
 <p align="center">
   <img src="hassan-wazni/demo.gif" width="700">
 </p>
