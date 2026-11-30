@@ -4,8 +4,8 @@ A Python-based application designed to manage and track recycling collections. T
 
 This project was developed as part of the **CP1 course** at **Lebanese American University (LAU), Beirut**, under the supervision of **Dr. Rachad Atat**.
 
-
+## Project Demo
 
 <p align="center">
-  <img src="project%20test/fb074575-0d0c-40c4-a77c-3545c185c3e1.gif" width="700">
+  <img src="demo.gif" width="700">
 </p>
