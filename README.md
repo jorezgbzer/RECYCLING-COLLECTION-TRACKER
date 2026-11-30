@@ -7,5 +7,5 @@ This project was developed as part of the **CP1 course** at **Lebanese American 
 
 
 <p align="center">
-  <img src="project%20test/demo.gif" width="700">
+  <img src="project%20test/fb074575-0d0c-40c4-a77c-3545c185c3e1.gif" width="700">
 </p>
