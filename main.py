@@ -17,7 +17,7 @@ class CollectionRecord:
         print("Week: " , self.week)
 
 
-# random helper tossed here because reasons
+
 def _validate_wt(w):
     return w > 0 and math.isfinite(w)
 
